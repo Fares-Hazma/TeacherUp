@@ -19,7 +19,9 @@ they receive. An admin dashboard controls the platform commission rate and setti
 
 The full project walkthrough is included in this repository:
 
-[Watch the demo video (2:11)](https://github.com/Fares-Hazma/TeacherUp/raw/main/demo.mp4)
+https://github.com/user-attachments/assets/0afee6c4-f3b3-47b1-b4f9-1bd0fd5b7b98
+
+Download: [demo.mp4](demo.mp4)
 
 ## Idea
 
@@ -94,7 +96,9 @@ they receive. An admin dashboard controls the platform commission rate and setti
 
 The full project walkthrough is included in this repository:
 
-[Watch the demo video (2:11)](https://github.com/Fares-Hazma/TeacherUp/raw/main/demo.mp4)
+https://github.com/user-attachments/assets/0afee6c4-f3b3-47b1-b4f9-1bd0fd5b7b98
+
+Download: [demo.mp4](demo.mp4)
 
 ## Idea
 
