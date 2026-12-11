@@ -19,7 +19,82 @@ they receive. An admin dashboard controls the platform commission rate and setti
 
 The full project walkthrough is included in this repository:
 
-[Watch the demo video](demo.mp4)
+[Watch the demo video (2:11)](https://github.com/Fares-Hazma/TeacherUp/raw/main/demo.mp4)
+
+## Idea
+
+Private tutoring is usually arranged through Facebook groups and WhatsApp: no verified teacher
+profiles, no clear pricing, and no way to compare teachers by subject, grade, area or teaching
+type. TeacherUp turns that into a single structured marketplace:
+
+- Students get one place to search, compare, save and request lessons.
+- Teachers get a public profile and a dashboard to manage their plans and requests.
+- The platform takes a configurable commission on every completed lesson.
+
+## Features
+
+**Student side**
+- Search and filter teachers by subject, grade, teaching type, price and rating
+- Teacher public profile with plans, rating and reviews
+- Saved (favourite) teachers
+- Send lesson requests and follow their status
+- Notifications with an unread badge
+
+**Teacher side**
+- Teacher registration and login
+- Dashboard with incoming requests and earnings
+- Plans management (Free / Pro / Premium)
+- Public profile editing
+
+**Admin side**
+- Admin login
+- Commission management (default 10%, configurable) with commission records
+- Platform settings
+
+**General**
+- Full Arabic / English interface with a language switcher
+- Role-based access guard on protected pages
+- Responsive layout for mobile, tablet and desktop
+
+## Tech Stack
+
+- HTML5
+- CSS3 (custom properties, per-page stylesheets, responsive layer)
+- Vanilla JavaScript (no framework)
+- Bootstrap 5.3 (layout and components)
+- Font Awesome 6 (icons)
+- Google Fonts (Cairo for Arabic, Inter for English)
+
+## Project Structure
+
+```
+TeacherUp/
+├── index.html                  # Landing page
+├── pages/                      # 17 inner pages (auth, dashboards, search, admin...)
+├── css/
+│   ├── variables.css           # Design tokens
+│   ├── main.css                # Global styles
+
+A web platform that connects students with private teachers. Students search for teachers by
+subject, grade and teaching type (online / offline), save their favourite teachers and send
+lesson requests. Teachers build a public profile, publish their plans and manage the requests
+they receive. An admin dashboard controls the platform commission rate and settings.
+
+**Course:** Web Applications - Team Project
+
+## Team
+
+| # | Name | Role |
+|---|------|------|
+| 1 | فتحي محمد الباز توفيق | Team leader |
+| 2 | محمد الهلالي محمد توفيق | Team member |
+| 3 | فارس أحمد أسعد إبراهيم حمزة | Team member |
+
+## Demo Video
+
+The full project walkthrough is included in this repository:
+
+[Watch the demo video (2:11)](https://github.com/Fares-Hazma/TeacherUp/raw/main/demo.mp4)
 
 ## Idea
 
