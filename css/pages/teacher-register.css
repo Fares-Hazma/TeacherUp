@@ -1,0 +1,293 @@
+.teacher-register-page {
+    background: var(--bg-color);
+    padding: 55px 0 80px;
+}
+
+.teacher-register-container {
+    width: 900px;
+    max-width: calc(100% - 30px);
+    margin: auto;
+}
+
+.teacher-register-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.register-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #EAF1FF;
+    color: var(--primary-blue);
+    padding: 9px 16px;
+    border-radius: var(--radius-pill);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.teacher-register-header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--primary-navy);
+    margin-bottom: 15px;
+}
+
+.teacher-register-header p {
+    max-width: 600px;
+    margin: auto;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.teacher-register-card {
+    background: var(--white);
+    padding: 40px;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.form-section {
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.form-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.form-section-heading > i {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: #EAF1FF;
+    color: var(--primary-blue);
+    font-size: 19px;
+}
+
+.form-section-heading h2 {
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--primary-navy);
+    margin-bottom: 5px;
+}
+
+.form-section-heading p {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.teacher-register-card .form-group-custom {
+    margin-bottom: 20px;
+}
+
+.teacher-register-card .form-group-custom label {
+    display: block;
+    color: var(--primary-navy);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.teacher-register-card input:not([type="checkbox"]),
+.teacher-register-card select,
+.teacher-register-card textarea {
+    width: 100%;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 13px 15px;
+    outline: none;
+    background: var(--white);
+    color: var(--text-primary);
+    transition: var(--transition);
+}
+
+.teacher-register-card input:not([type="checkbox"]),
+.teacher-register-card select {
+    height: 50px;
+}
+
+.teacher-register-card textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+.teacher-register-card input:focus,
+.teacher-register-card select:focus,
+.teacher-register-card textarea:focus {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 3px rgba(36, 107, 253, 0.1);
+}
+
+.teaching-method-options {
+    display: flex;
+    gap: 15px;
+}
+
+.method-option {
+    flex: 1;
+    cursor: pointer;
+}
+
+.method-option input {
+    display: none;
+}
+
+.method-option span {
+    min-height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+    transition: var(--transition);
+}
+
+.method-option span i {
+    font-size: 18px;
+}
+
+.method-option input:checked + span {
+    border-color: var(--primary-blue);
+    background: #EAF1FF;
+    color: var(--primary-blue);
+}
+
+.password-input {
+    position: relative;
+}
+
+.password-input input {
+    padding-right: 45px !important;
+}
+
+.password-input .toggle-password {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+}
+
+.character-counter {
+    text-align: right;
+    color: var(--text-secondary);
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+.teacher-terms {
+    margin: 20px 0;
+}
+
+.teacher-terms label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.teacher-terms input {
+    margin-top: 4px;
+    accent-color: var(--primary-blue);
+}
+
+.teacher-register-submit {
+    width: 100%;
+    border: none;
+    padding: 15px;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.teacher-login-link {
+    text-align: center;
+    margin-top: 25px;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.teacher-login-link a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+#teacherRegisterMessage {
+    display: none;
+    padding: 14px;
+    border-radius: var(--radius-md);
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.teacher-register-success {
+    display: block !important;
+    background: #E8F8EE;
+    color: #198754;
+}
+
+.teacher-register-error {
+    display: block !important;
+    background: #FDECEC;
+    color: #DC3545;
+}
+
+@media (max-width: 768px) {
+    .teacher-register-page {
+        padding: 35px 0 55px;
+    }
+
+    .teacher-register-header h1 {
+        font-size: 29px;
+    }
+
+    .teacher-register-card {
+        padding: 25px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .teacher-register-card {
+        padding: 20px;
+    }
+
+    .form-section-heading h2 {
+        font-size: 17px;
+    }
+
+    .teaching-method-options {
+        flex-direction: column;
+    }
+}
+

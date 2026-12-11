@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+              content="width=device-width, initial-scale=1.0">
+        <title>TeacherUp</title>
+
+        <link rel="preconnect"
+              href="https://fonts.googleapis.com">
+        <link rel="preconnect"
+              href="https://fonts.gstatic.com"
+              crossorigin>
+
+        <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+              rel="stylesheet">
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+              rel="stylesheet">
+
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+              rel="stylesheet">
+
+        <link rel="stylesheet"
+              href="css/variables.css">
+        <link rel="stylesheet"
+              href="css/main.css">
+        <link rel="stylesheet"
+              href="css/components/navbar.css">
+        <link rel="stylesheet"
+              href="css/pages/home.css">
+        <link rel="stylesheet"
+              href="css/pages/subjects.css">
+        <link rel="stylesheet"
+              href="css/pages/teachers.css">
+        <link rel="stylesheet"
+              href="css/pages/how-it-works.css">
+        <link rel="stylesheet"
+              href="css/pages/become-teacher.css">
+        <link rel="stylesheet"
+              href="css/pages/why-teacherup.css">
+        <link rel="stylesheet"
+              href="css/pages/cta.css">
+        <link rel="stylesheet"
+              href="css/pages/footer.css">
+        <link rel="stylesheet"
+              href="css/responsive.css">
+    </head>
+
+    <body>
+
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+
+                <a class="navbar-brand"
+                   href="index.html">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    Teacher<span>Up</span>
+                </a>
+
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarMenu"
+                        aria-controls="navbarMenu"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="collapse navbar-collapse"
+                     id="navbarMenu">
+
+                    <ul class="navbar-nav mx-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link active"
+                               href="index.html"
+                               data-translate="home">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="pages/search-teachers.html"
+                               data-translate="findTeachers">
+                                Find Teachers
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="#about"
+                               data-translate="about">
+                                About
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <button class="language-switch"
+                                    type="button">
+                                AR
+                            </button>
+                        </li>
+
+                    </ul>
+
+                    <div class="navbar-actions">
+
+                        <a href="pages/login.html"
+                           class="btn-outline-custom guest-nav-item">
+                            Login
+                        </a>
+
+                        <a href="pages/student-register.html"
+                           class="btn-orange guest-nav-item">
+                            Join Now
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </nav>
+
+
+        <section class="hero"
+                 id="home">
+            <div class="container">
+                <div class="hero-content">
+
+                    <div class="hero-text">
+                        <span class="hero-badge">
+                            <i class="fa-solid fa-star"></i>
+                            Your learning journey starts here
+                        </span>
+
+                        <h1 data-translate="heroTitle">
+                            Find Your Perfect <span>Teacher</span>
+                        </h1>
+
+                        <p data-translate="heroSubtitle">
+                            Learn from the best teachers and achieve your educational goals.
+                        </p>
+
+                        <form class="hero-search"
+                              id="teacherSearchForm">
+                            <div class="search-field">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                                <input type="text"
+                                       id="teacherSearchInput"
+                                       placeholder="Search by subject, teacher or grade...">
+                            </div>
+
+                            <button type="submit"
+                                    class="btn-primary-custom"
+                                    id="teacherSearchButton">
+                                Search
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="pages/search-teachers.html"
+                           class="btn-primary-custom">
+                            Explore Teachers
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                        <a href="pages/teacher-register.html"
+                           class="btn-outline-custom">
+                            Become a Teacher
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <h3>500+</h3>
+                            <p>Teachers</p>
+                        </div>
+
+                        <div class="stat-item">
+                            <h3>20+</h3>
+                            <p>Subjects</p>
+                        </div>
+
+                        <div class="stat-item">
+                            <h3>1000+</h3>
+                            <p>Students</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-image-card">
+                        <div class="hero-image-placeholder">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                            <span>Learn from the best</span>
+                        </div>
+
+                        <div class="floating-card floating-card-top">
+                            <i class="fa-solid fa-star"></i>
+                            <div>
+                                <strong>4.9/5</strong>
+                                <small>Teacher Rating</small>
+                            </div>
+                        </div>
+
+                        <div class="floating-card floating-card-bottom">
+                            <i class="fa-solid fa-users"></i>
+                            <div>
+                                <strong>Great Teachers</strong>
+                                <small>Ready to help you</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="subjects-section"
+                 id="subjects">
+            <div class="container">
+
+                <div class="section-header">
+                    <div>
+                        <span class="section-tag">Explore Subjects</span>
+                        <h2 class="section-title"
+                            data-translate="browseSubjects">Browse Subjects</h2>
+                        <p class="section-subtitle">
+                            Find the right teacher for every subject and start learning.
+                        </p>
+                    </div>
+
+                    <a href="pages/search-teachers.html"
+                       class="view-all-link">
+                        View All
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="subjects-grid">
+
+                    <a href="pages/search-teachers.html?subject=mathematics"
+                       class="subject-card">
+                        <div class="subject-icon math-icon">
+                            <i class="fa-solid fa-calculator"></i>
+                        </div>
+                        <h3 data-translate="mathematics">Mathematics</h3>
+                        <p>Find Mathematics Teachers</p>
+                        <div class="subject-arrow">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </a>
+
+                    <a href="pages/search-teachers.html?subject=physics"
+                       class="subject-card">
+                        <div class="subject-icon physics-icon">
+                            <i class="fa-solid fa-atom"></i>
+                        </div>
+                        <h3 data-translate="physics">Physics</h3>
+                        <p>Find Physics Teachers</p>
+                        <div class="subject-arrow">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </a>
+
+                    <a href="pages/search-teachers.html?subject=chemistry"
+                       class="subject-card">
+                        <div class="subject-icon chemistry-icon">
+                            <i class="fa-solid fa-flask"></i>
+                        </div>
+                        <h3 data-translate="chemistry">Chemistry</h3>
+                        <p>Find Chemistry Teachers</p>
+                        <div class="subject-arrow">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </a>
+
+                    <a href="pages/search-teachers.html?subject=biology"
+                       class="subject-card">
+                        <div class="subject-icon biology-icon">
+                            <i class="fa-solid fa-dna"></i>
+                        </div>
+                        <h3 data-translate="biology">Biology</h3>
+                        <p>Find Biology Teachers</p>
+                        <div class="subject-arrow">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </a>
+
+                    <a href="pages/search-teachers.html?subject=arabic"
+                       class="subject-card">
+                        <div class="subject-icon arabic-icon">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+                        <h3 data-translate="arabic">Arabic</h3>
+                        <p>Find Arabic Teachers</p>
+                        <div class="subject-arrow">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </a>
+
+                    <a href="pages/search-teachers.html?subject=english"
+                       class="subject-card">
+                        <div class="subject-icon english-icon">
+                            <i class="fa-solid fa-language"></i>
+                        </div>
+                        <h3 data-translate="english">English</h3>
+                        <p>Find English Teachers</p>
+                        <div class="subject-arrow">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section class="featured-teachers"
+                 id="teachers">
+            <div class="container">
+
+                <div class="section-header">
+                    <div>
+                        <span class="section-tag">Meet Our Teachers</span>
+                        <h2 class="section-title"
+                            data-translate="featuredTeachers">Featured Teachers</h2>
+                        <p class="section-subtitle">
+                            Discover teachers and explore their teaching profiles.
+                        </p>
+                    </div>
+
+                    <a href="pages/search-teachers.html"
+                       class="view-all-link">
+                        View All Teachers
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="teachers-grid">
+
+                    <div class="teacher-card">
+                        <div class="teacher-image">
+                            <img src="assets/images/teachers/teacher-2.jpg"
+                                 alt="Teacher">
+                            <span class="teacher-badge">Demo Profile</span>
+                            <button class="favorite-btn"
+                                    type="button">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                        </div>
+
+                        <div class="teacher-info">
+                            <div class="teacher-subject">Mathematics</div>
+                            <h3>Ahmed Mohamed</h3>
+                            <p class="teacher-description">Mathematics Teacher</p>
+
+                            <div class="teacher-details">
+                                <span>
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                    Secondary
+                                </span>
+                                <span>
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    Mansoura
+                                </span>
+                            </div>
+
+                            <div class="teacher-footer">
+                                <div class="teacher-price">
+                                    <strong>150 EGP</strong>
+                                    <span>/ session</span>
+                                </div>
+
+                                <a href="pages/teacher-profile.html"
+                                   class="teacher-view-btn">
+                                    View Profile
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="teacher-card">
+                        <div class="teacher-image">
+                            <img src="assets/images/teachers/teacher-1.jpg"
+                                 alt="Teacher">
+                            <span class="teacher-badge">Demo Profile</span>
+                            <button class="favorite-btn"
+                                    type="button">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                        </div>
+
+                        <div class="teacher-info">
+                            <div class="teacher-subject">Physics</div>
+                            <h3>Mohamed Ali</h3>
+                            <p class="teacher-description">Physics Teacher</p>
+
+                            <div class="teacher-details">
+                                <span>
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                    Secondary
+                                </span>
+                                <span>
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    Mansoura
+                                </span>
+                            </div>
+
+                            <div class="teacher-footer">
+                                <div class="teacher-price">
+                                    <strong>120 EGP</strong>
+                                    <span>/ session</span>
+                                </div>
+
+                                <a href="pages/teacher-profile.html"
+                                   class="teacher-view-btn">
+                                    View Profile
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="teacher-card">
+                        <div class="teacher-image">
+                            <img src="assets/images/teachers/teacher-3.jpg"
+                                 alt="Teacher">
+                            <span class="teacher-badge">Demo Profile</span>
+                            <button class="favorite-btn"
+                                    type="button">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                        </div>
+
+                        <div class="teacher-info">
+                            <div class="teacher-subject">English</div>
+                            <h3>Sarah Hassan</h3>
+                            <p class="teacher-description">English Teacher</p>
+
+                            <div class="teacher-details">
+                                <span>
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                    Preparatory
+                                </span>
+                                <span>
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    Mansoura
+                                </span>
+                            </div>
+
+                            <div class="teacher-footer">
+                                <div class="teacher-price">
+                                    <strong>100 EGP</strong>
+                                    <span>/ session</span>
+                                </div>
+
+                                <a href="pages/teacher-profile.html"
+                                   class="teacher-view-btn">
+                                    View Profile
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section class="how-it-works"
+                 id="how-it-works">
+            <div class="container">
+
+                <div class="how-header">
+                    <span class="section-tag">Simple Process</span>
+                    <h2 class="section-title"
+                        data-translate="howItWorks">
+                        How It Works
+                    </h2>
+                    <p class="section-subtitle">
+                        Find your perfect teacher in just three simple steps.
+                    </p>
+                </div>
+
+                <div class="steps-grid">
+
+                    <div class="step-card">
+                        <div class="step-number">01</div>
+
+                        <div class="step-icon">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+
+                        <h3>Search for a Teacher</h3>
+
+                        <p>
+                            Search by subject, grade, location or teacher name
+                            to find the perfect match.
+                        </p>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-number">02</div>
+
+                        <div class="step-icon">
+                            <i class="fa-solid fa-user-check"></i>
+                        </div>
+
+                        <h3>Explore Profiles</h3>
+
+                        <p>
+                            View teacher profiles, qualifications, teaching
+                            experience and available lesson options.
+                        </p>
+                    </div>
+
+                    <div class="step-card">
+                        <div class="step-number">03</div>
+
+                        <div class="step-icon">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+
+                        <h3>Contact & Start Learning</h3>
+
+                        <p>
+                            Send a lesson request and connect with your
+                            selected teacher to begin your journey.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="steps-cta">
+                    <a href="pages/search-teachers.html"
+                       class="btn-primary-custom">
+                        Find Your Teacher
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="become-teacher"
+                 id="become-teacher">
+            <div class="container">
+
+                <div class="become-teacher-content">
+
+                    <div class="become-teacher-text">
+                        <span class="teacher-section-badge">
+                            <i class="fa-solid fa-rocket"></i>
+                            Start Your Teaching Journey
+                        </span>
+
+                        <h2>
+                            Your Teaching Career
+                            <span>Deserves to Grow</span>
+                        </h2>
+
+                        <p>
+                            Whether you're an experienced teacher or just starting
+                            your career, TeacherUp helps you reach students,
+                            showcase your skills and build your teaching reputation.
+                        </p>
+
+                        <div class="teacher-benefits">
+
+                            <div class="benefit-item">
+                                <i class="fa-solid fa-check"></i>
+                                <span>Reach More Students</span>
+                            </div>
+
+                            <div class="benefit-item">
+                                <i class="fa-solid fa-check"></i>
+                                <span>Create Your Professional Profile</span>
+                            </div>
+
+                            <div class="benefit-item">
+                                <i class="fa-solid fa-check"></i>
+                                <span>Showcase Your Teaching Skills</span>
+                            </div>
+
+                            <div class="benefit-item">
+                                <i class="fa-solid fa-check"></i>
+                                <span>Build Your Teaching Reputation</span>
+                            </div>
+
+                        </div>
+
+                        <a href="pages/teacher-register.html"
+                           class="btn-orange">
+                            Join as a Teacher
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                    <div class="become-teacher-visual">
+                        <div class="teacher-visual-card">
+                            <div class="teacher-visual-icon">
+                                <i class="fa-solid fa-chalkboard-user"></i>
+                            </div>
+
+                            <h3>Your Skills. Your Students. Your Future.</h3>
+
+                            <p>
+                                Start building your professional presence
+                                and connect with students looking for you.
+                            </p>
+
+                            <div class="teacher-visual-bottom">
+                                <div class="mini-avatar">
+                                    <i class="fa-solid fa-user"></i>
+                                </div>
+
+                                <div>
+                                    <strong>New Teachers Welcome</strong>
+                                    <span>Every journey starts somewhere.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="why-teacherup"
+                 id="why-teacherup">
+            <div class="container">
+
+                <div class="why-header">
+                    <span class="section-tag">Our Advantages</span>
+                    <h2 class="section-title"
+                        data-translate="whyTeacherUp">
+                        Why TeacherUp?
+                    </h2>
+                    <p class="section-subtitle">
+                        A smarter way to connect students with teachers
+                        and help educators grow.
+                    </p>
+                </div>
+
+                <div class="advantages-grid">
+
+                    <div class="advantage-card">
+                        <div class="advantage-icon blue">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+
+                        <h3>Easy Teacher Discovery</h3>
+
+                        <p>
+                            Find teachers by subject, grade, location
+                            and teaching preferences.
+                        </p>
+                    </div>
+
+                    <div class="advantage-card">
+                        <div class="advantage-icon orange">
+                            <i class="fa-solid fa-id-card"></i>
+                        </div>
+
+                        <h3>Detailed Profiles</h3>
+
+                        <p>
+                            Explore qualifications, teaching experience,
+                            educational content and personal introductions.
+                        </p>
+                    </div>
+
+                    <div class="advantage-card">
+                        <div class="advantage-icon teal">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+
+                        <h3>Opportunities for New Teachers</h3>
+
+                        <p>
+                            Give new educators a chance to showcase their skills
+                            and reach students without needing an established reputation.
+                        </p>
+                    </div>
+
+                    <div class="advantage-card">
+                        <div class="advantage-icon purple">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+
+                        <h3>Teaching Samples</h3>
+
+                        <p>
+                            Discover teachers through sample explanations,
+                            videos and educational materials.
+                        </p>
+                    </div>
+
+                    <div class="advantage-card">
+                        <div class="advantage-icon green">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+
+                        <h3>Save Your Favorites</h3>
+
+                        <p>
+                            Keep your favorite teachers in one place
+                            and return to their profiles anytime.
+                        </p>
+                    </div>
+
+                    <div class="advantage-card">
+                        <div class="advantage-icon red">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+
+                        <h3>Direct Communication</h3>
+
+                        <p>
+                            Send lesson requests and communicate with teachers
+                            to discuss your learning needs.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-container">
+                    <h2>Ready to Start Your Learning Journey?</h2>
+
+                    <p>
+                        Join TeacherUp today and connect with the right teacher
+                        to achieve your educational goals.
+                    </p>
+
+                    <div class="cta-buttons">
+                        <a href="pages/student-register.html"
+                           class="cta-student-btn">
+                            <i class="fa-solid fa-user-graduate"></i>
+                            Join as a Student
+                        </a>
+
+                        <a href="pages/teacher-register.html"
+                           class="cta-teacher-btn">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                            Join as a Teacher
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <footer class="footer"
+                id="footer">
+            <div class="container">
+
+                <div class="footer-grid">
+
+                    <div class="footer-about">
+                        <div class="footer-brand">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            Teacher<span>Up</span>
+                        </div>
+
+                        <p data-translate="footerText">
+                            Connecting students with the right teachers.
+                        </p>
+
+                        <div class="footer-social">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+
+                        <div class="footer-links">
+                            <a href="index.html">Home</a>
+                            <a href="pages/search-teachers.html">Find Teachers</a>
+                            <a href="#subjects">Subjects</a>
+                            <a href="#how-it-works">How It Works</a>
+                        </div>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>For Students</h4>
+
+                        <div class="footer-links">
+                            <a href="pages/student-register.html">Create Account</a>
+                            <a href="pages/search-teachers.html">Browse Teachers</a>
+                            <a href="pages/saved-teachers.html">Saved Teachers</a>
+                            <a href="pages/student-requests.html">My Requests</a>
+                        </div>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>For Teachers</h4>
+
+                        <div class="footer-links">
+                            <a href="pages/teacher-register.html">Join TeacherUp</a>
+                            <a href="pages/login.html">Teacher Login</a>
+                            <a href="pages/teacher-dashboard.html">Dashboard</a>
+                            <a href="#become-teacher">Grow Your Career</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+                    <p>© 2026 TeacherUp. All rights reserved.</p>
+
+                    <div class="footer-bottom-links">
+                        <a href="pages/about.html">About Us</a>
+                        <a href="pages/contact.html">Contact</a>
+                    </div>
+                </div>
+
+            </div>
+        </footer>
+
+
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+        <script src="js/main.js"></script>
+        <script src="js/language.js"></script>
+        <script src="js/navbar.js"></script>
+        <script src="js/search.js"></script>
+
+    </body>
+
+</html>

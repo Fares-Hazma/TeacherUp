@@ -1,0 +1,342 @@
+body {
+    background: var(--bg-color);
+    color: var(--text-primary);
+}
+
+.public-container {
+    width: min(1100px, 92%);
+    margin: auto;
+}
+
+.public-navbar {
+    background: var(--white);
+    padding: 18px 0;
+    box-shadow: var(--shadow-sm);
+}
+
+.navbar-content,
+.navbar-links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand-logo {
+    color: var(--primary-navy);
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.brand-logo span {
+    color: var(--primary-blue);
+}
+
+.navbar-links {
+    gap: 25px;
+}
+
+.navbar-links a {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.navbar-links a:hover {
+    color: var(--primary-blue);
+}
+
+.profile-main {
+    padding-top: 35px;
+    padding-bottom: 60px;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.back-link:hover {
+    color: var(--primary-blue);
+}
+
+.profile-hero {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 25px;
+}
+
+.teacher-avatar {
+    width: 115px;
+    height: 115px;
+    min-width: 115px;
+    border-radius: 50%;
+    background: var(--primary-blue);
+    color: var(--white);
+    display: grid;
+    place-items: center;
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.verified-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #15966e;
+    background: #e9f8f3;
+    padding: 7px 12px;
+    border-radius: var(--radius-pill);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.teacher-main-info h1 {
+    color: var(--primary-navy);
+    font-size: 30px;
+    font-weight: 800;
+    margin: 12px 0 5px;
+}
+
+.teacher-subject {
+    color: var(--primary-blue);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.teacher-location {
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.profile-details-card,
+.contact-card {
+    background: var(--white);
+    padding: 28px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.section-heading h2,
+.details-title {
+    color: var(--primary-navy);
+    font-size: 20px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.teacher-description {
+    color: var(--text-secondary);
+    line-height: 1.9;
+    font-size: 15px;
+    margin: 20px 0;
+    overflow-wrap: anywhere;
+}
+
+.details-divider,
+.contact-divider {
+    height: 1px;
+    background: var(--border-color);
+    margin: 25px 0;
+}
+
+.details-title {
+    margin-bottom: 22px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 18px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.info-item > i {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    display: grid;
+    place-items: center;
+    background: #eef4ff;
+    color: var(--primary-blue);
+    border-radius: 12px;
+}
+
+.info-item span {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.info-item strong {
+    display: block;
+    color: var(--text-primary);
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.price-label {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.price-value {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.price-value strong {
+    color: var(--primary-blue);
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.price-value span {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.contact-card h3 {
+    color: var(--primary-navy);
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin-bottom: 17px;
+    overflow-wrap: anywhere;
+}
+
+.contact-item i {
+    color: var(--primary-blue);
+    margin-top: 2px;
+}
+
+.contact-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: var(--radius-md);
+    background: var(--accent-orange);
+    color: var(--white);
+    font-weight: 700;
+    margin-top: 10px;
+    transition: var(--transition);
+}
+
+.contact-btn:hover {
+    background: var(--orange-hover);
+}
+
+.contact-note {
+    color: var(--text-secondary);
+    font-size: 11px;
+    text-align: center;
+    line-height: 1.6;
+    margin: 13px 0 0;
+}
+
+.not-found {
+    background: var(--white);
+    padding: 60px 20px;
+    border-radius: var(--radius-lg);
+    text-align: center;
+}
+
+.not-found > i {
+    font-size: 45px;
+    color: var(--text-secondary);
+    margin-bottom: 20px;
+}
+
+.not-found h2 {
+    color: var(--primary-navy);
+    font-weight: 800;
+}
+
+.not-found p {
+    color: var(--text-secondary);
+}
+
+.not-found a {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 20px;
+    background: var(--primary-blue);
+    color: var(--white);
+    border-radius: var(--radius-md);
+    text-decoration: none;
+}
+
+@media (max-width: 800px) {
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar-links {
+        gap: 12px;
+    }
+
+    .navbar-links a {
+        font-size: 12px;
+    }
+
+    .profile-hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+
+    .teacher-main-info h1 {
+        font-size: 24px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-details-card,
+    .contact-card {
+        padding: 22px;
+    }
+}

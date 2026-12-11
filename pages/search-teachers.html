@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en"
+      dir="ltr">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+              content="width=device-width, initial-scale=1.0">
+        <title>Find Teachers | TeacherUp</title>
+
+        <link rel="preconnect"
+              href="https://fonts.googleapis.com">
+        <link rel="preconnect"
+              href="https://fonts.gstatic.com"
+              crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+              rel="stylesheet">
+
+        <link rel="stylesheet"
+              href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+        <link rel="stylesheet"
+              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+        <link rel="stylesheet"
+              href="../css/variables.css">
+        <link rel="stylesheet"
+              href="../css/main.css">
+        <link rel="stylesheet"
+              href="../css/components/navbar.css">
+        <link rel="stylesheet"
+              href="../css/responsive.css">
+        <link rel="stylesheet"
+              href="../css/pages/search.css">
+        <link rel="stylesheet"
+              href="../css/pages/teachers.css">
+        <link rel="stylesheet"
+              href="../css/pages/footer.css">
+    </head>
+
+    <body>
+
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand"
+                   href="../index.html">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    Teacher<span>Up</span>
+                </a>
+
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarMenu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="collapse navbar-collapse"
+                     id="navbarMenu">
+                    <ul class="navbar-nav mx-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="../index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active"
+                               href="search-teachers.html">Find Teachers</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="../index.html#why-teacherup">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <button class="language-switch"
+                                    type="button">AR</button>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section class="search-page">
+            <div class="container">
+
+                <div class="search-page-header">
+                    <h1>Find Your Perfect Teacher</h1>
+                    <p>Explore teachers and find the right one for your learning journey.</p>
+                </div>
+
+                <div class="search-main-box">
+                    <form id="teachersPageSearch">
+                        <div class="search-main-field">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text"
+                                   id="searchQuery"
+                                   placeholder="Subject, teacher name or grade">
+                        </div>
+
+                        <button type="submit"
+                                class="btn-primary-custom">
+                            Search
+                        </button>
+                    </form>
+                </div>
+
+                <div class="search-layout">
+
+                    <aside class="search-filters">
+
+                        <div class="filters-header">
+                            <h3>Filters</h3>
+                            <button type="button"
+                                    id="clearFilters">Clear All</button>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4>Subject</h4>
+
+                            <label class="filter-option">
+                                <input type="checkbox"
+                                       name="subject"
+                                       value="Mathematics">
+                                <span>Mathematics</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox"
+                                       name="subject"
+                                       value="Physics">
+                                <span>Physics</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox"
+                                       name="subject"
+                                       value="Chemistry">
+                                <span>Chemistry</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox"
+                                       name="subject"
+                                       value="Biology">
+                                <span>Biology</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox"
+                                       name="subject"
+                                       value="Arabic">
+                                <span>Arabic</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox"
+                                       name="subject"
+                                       value="English">
+                                <span>English</span>
+                            </label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4>Grade</h4>
+
+                            <select id="gradeFilter"
+                                    class="form-control-custom">
+                                <option value="">All Grades</option>
+                                <option value="Primary">Primary</option>
+                                <option value="Preparatory">Preparatory</option>
+                                <option value="Secondary">Secondary</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4>Teaching Type</h4>
+
+                            <label class="filter-option">
+                                <input type="checkbox"
+                                       name="teachingType"
+                                       value="Online">
+                                <span>Online</span>
+                            </label>
+
+                            <label class="filter-option">
+                                <input type="checkbox"
+                                       name="teachingType"
+                                       value="Offline">
+                                <span>In Person</span>
+                            </label>
+                        </div>
+
+                        <div class="filter-group">
+                            <h4>Price Per Session</h4>
+
+                            <select id="priceFilter"
+                                    class="form-control-custom">
+                                <option value="">Any Price</option>
+                                <option value="0-100">Under 100 EGP</option>
+                                <option value="100-200">100 - 200 EGP</option>
+                                <option value="200-300">200 - 300 EGP</option>
+                                <option value="300-99999">Above 300 EGP</option>
+                            </select>
+                        </div>
+
+                        <button class="btn-primary-custom filter-apply-btn"
+                                id="applyFilters">
+                            Apply Filters
+                        </button>
+
+                    </aside>
+
+                    <div class="search-results">
+
+                        <div class="results-header">
+                            <div>
+                                <h2>Available Teachers</h2>
+                                <p id="resultsCount">Explore our teachers</p>
+                            </div>
+
+                            <select id="sortTeachers"
+                                    class="form-control-custom">
+                                <option value="default">Recommended</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                            </select>
+                        </div>
+
+                        <div class="teachers-grid"
+                             id="searchTeachersGrid"></div>
+
+                        <div class="no-results"
+                             id="noResults">
+                            <i class="fa-solid fa-user-slash"></i>
+                            <h3>No teachers found</h3>
+                            <p>Try changing your search or filters.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-bottom">
+                    <p>© 2026 TeacherUp. All rights reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="../index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="../js/main.js"></script>
+        <script src="../js/language.js"></script>
+        <script src="../js/navbar.js"></script>
+        <script src="../js/data/teachers.js"></script>
+        <script src="../js/pages/search.js"></script>
+
+    </body>
+
+</html>

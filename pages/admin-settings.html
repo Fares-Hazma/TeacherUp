@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en"
+      dir="ltr">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+              content="width=device-width, initial-scale=1.0">
+        <title>Admin Settings | TeacherUp</title>
+
+        <link rel="preconnect"
+              href="https://fonts.googleapis.com">
+        <link rel="preconnect"
+              href="https://fonts.gstatic.com"
+              crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+              rel="stylesheet">
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+              rel="stylesheet">
+        <link rel="stylesheet"
+              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+        <link rel="stylesheet"
+              href="../css/variables.css">
+        <link rel="stylesheet"
+              href="../css/main.css">
+        <link rel="stylesheet"
+              href="../css/pages/admin-settings.css">
+    </head>
+
+    <body>
+
+        <header class="admin-settings-header">
+            <div class="admin-settings-container">
+                <a href="admin-commissions.html"
+                   class="admin-brand">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    TeacherUp
+                    <span>Admin</span>
+                </a>
+
+                <div class="admin-header-actions">
+                    <a href="admin-commissions.html"
+                       class="back-dashboard-btn">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        Dashboard
+                    </a>
+
+                    <button type="button"
+                            id="adminLogout"
+                            class="admin-logout-btn">
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                        Logout
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main class="admin-settings-page">
+            <div class="admin-settings-container">
+
+                <div class="settings-heading">
+                    <div>
+                        <span class="settings-label">ADMINISTRATION</span>
+                        <h1>Platform Settings</h1>
+                        <p>Manage TeacherUp platform commission settings.</p>
+                    </div>
+
+                    <div class="settings-heading-icon">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                </div>
+
+                <section class="settings-card">
+
+                    <div class="settings-card-heading">
+                        <div class="settings-icon">
+                            <i class="fa-solid fa-percent"></i>
+                        </div>
+
+                        <div>
+                            <h2>Lesson Commission</h2>
+                            <p>Set the percentage TeacherUp earns from each completed lesson.</p>
+                        </div>
+                    </div>
+
+                    <div class="current-rate-box">
+                        <span>Current Commission Rate</span>
+                        <strong id="currentRate">10%</strong>
+                    </div>
+
+                    <form id="commissionSettingsForm">
+
+                        <div class="commission-input-group">
+                            <label for="commissionRate">
+                                New Commission Percentage
+                            </label>
+
+                            <div class="commission-input-wrapper">
+                                <input type="number"
+                                       id="commissionRate"
+                                       name="commissionRate"
+                                       min="0"
+                                       max="100"
+                                       step="0.01"
+                                       placeholder="Enter percentage"
+                                       required>
+
+                                <span>%</span>
+                            </div>
+
+                            <small>Enter a percentage between 0 and 100.</small>
+                        </div>
+
+                        <div class="commission-example">
+                            <h3>
+                                <i class="fa-solid fa-calculator"></i>
+                                Commission Example
+                            </h3>
+
+                            <div class="example-row">
+                                <span>Lesson Price</span>
+                                <strong>100 EGP</strong>
+                            </div>
+
+                            <div class="example-row">
+                                <span>TeacherUp Commission</span>
+                                <strong id="exampleCommission">10 EGP</strong>
+                            </div>
+
+                            <div class="example-row example-total">
+                                <span>Teacher Earnings</span>
+                                <strong id="exampleEarnings">90 EGP</strong>
+                            </div>
+                        </div>
+
+                        <div class="settings-warning">
+                            <i class="fa-solid fa-circle-info"></i>
+
+                            <p>
+                                The new commission rate will apply only to future completed lessons.
+                                Previously completed lessons will keep their original commission rate.
+                            </p>
+                        </div>
+
+                        <div id="settingsMessage"
+                             class="settings-message"></div>
+
+                        <div class="settings-actions">
+                            <button type="submit"
+                                    class="save-settings-btn">
+                                <i class="fa-solid fa-floppy-disk"></i>
+                                Save Settings
+                            </button>
+
+                            <button type="button"
+                                    id="resetSettings"
+                                    class="reset-settings-btn">
+                                Reset to Default
+                            </button>
+                        </div>
+
+                    </form>
+                </section>
+
+            </div>
+        </main>
+
+        <script src="../js/config.js"></script>
+        <script src="../js/pages/admin-settings.js"></script>
+
+    </body>
+
+</html>

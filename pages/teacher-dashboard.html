@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+              content="width=device-width, initial-scale=1.0">
+        <title>Teacher Dashboard | TeacherUp</title>
+
+        <link rel="stylesheet"
+              href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+        <link rel="stylesheet"
+              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet"
+              href="../css/variables.css">
+        <link rel="stylesheet"
+              href="../css/main.css">
+        <link rel="stylesheet"
+              href="../css/components/navbar.css">
+        <link rel="stylesheet"
+              href="../css/responsive.css">
+        <link rel="stylesheet"
+              href="../css/pages/teacher-dashboard.css">
+    </head>
+
+    <body>
+
+        <nav class="dashboard-navbar">
+            <div class="dashboard-container navbar-content">
+                <a href="../index.html"
+                   class="brand-logo">Teacher<span>Up</span></a>
+
+                <div class="navbar-actions">
+                    <a href="../index.html">Home</a>
+
+                    <a href="teacher-plans.html">
+                        <i class="fa-solid fa-crown"></i>
+                        Plans
+                    </a>
+
+                    <a href="notifications.html"
+                       class="notification-link">
+                        <i class="fa-regular fa-bell"></i>
+                        Notifications
+                        <span id="notificationCount"
+                              class="notification-count">0</span>
+                    </a>
+
+                    <button id="logoutBtn"
+                            class="logout-btn">
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                        Logout
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <main class="dashboard-container dashboard-main">
+
+            <section class="welcome-section">
+                <div>
+                    <span class="welcome-label">TEACHER DASHBOARD</span>
+                    <h1>Welcome, <span id="teacherName">Teacher</span>!</h1>
+                    <p>Manage your teaching profile and grow your presence on TeacherUp.</p>
+                </div>
+
+                <div class="teacher-status">
+                    <i class="fa-solid fa-circle-check"></i>
+                    New Teacher
+                </div>
+            </section>
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+                    <div>
+                        <h3>0</h3>
+                        <p>Students</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon orange">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                    </div>
+                    <div>
+                        <h3 id="requestsCount">0</h3>
+                        <p>Lesson Requests</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon teal">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <div>
+                        <h3>0</h3>
+                        <p>Profile Views</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="dashboard-content">
+
+                <div class="profile-card">
+                    <div class="card-heading">
+                        <div>
+                            <h2>Teaching Profile</h2>
+                            <p>Your professional information</p>
+                        </div>
+                        <span class="profile-badge">Your Profile</span>
+                    </div>
+
+                    <div class="profile-header">
+                        <div class="profile-avatar"
+                             id="teacherInitials">T</div>
+                        <div>
+                            <h3 id="profileName">Teacher Name</h3>
+                            <p id="profileSubject">Subject</p>
+                        </div>
+                    </div>
+
+                    <div class="profile-details">
+                        <div class="detail-item">
+                            <span>Email</span>
+                            <strong id="profileEmail">-</strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <span>Phone</span>
+                            <strong id="profilePhone">-</strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <span>City</span>
+                            <strong id="profileLocation">-</strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <span>Teaching Price</span>
+                            <strong id="profilePrice">-</strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <span>Experience</span>
+                            <strong id="profileExperience">-</strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <span>Grades</span>
+                            <strong id="profileGrade">-</strong>
+                        </div>
+
+                        <div class="detail-item full-width">
+                            <span>Teaching Methods</span>
+                            <strong id="profileMethods">-</strong>
+                        </div>
+
+                        <div class="detail-item full-width">
+                            <span>About Me</span>
+                            <p id="profileDescription">-</p>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="dashboard-sidebar">
+                    <div class="quick-actions-card">
+                        <h2>Quick Actions</h2>
+
+                        <a href="../index.html"
+                           class="quick-action">
+                            <i class="fa-solid fa-house"></i>
+                            <span>Visit Homepage</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+
+                        <a href="search-teachers.html"
+                           class="quick-action">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <span>Explore Teachers</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+
+                        <a href="teacher-edit-profile.html"
+                           class="quick-action">
+                            <i class="fa-solid fa-user-pen"></i>
+                            <span>Edit Profile</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+
+                        <a href="teacher-plans.html"
+                           class="quick-action">
+                            <i class="fa-solid fa-crown"></i>
+                            <span>Upgrade Your Plan</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+
+                        <a href="#"
+                           class="quick-action"
+                           id="publicProfileBtn">
+                            <i class="fa-solid fa-eye"></i>
+                            <span>View Public Profile</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3>Grow Your Teaching Career</h3>
+                        <p>Complete your profile with clear information to help students understand your teaching
+                            experience.</p>
+                    </div>
+                </aside>
+
+            </section>
+
+            <section class="requests-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Lesson Requests</h2>
+                        <p>Manage lesson requests sent by students.</p>
+                    </div>
+
+                    <span class="requests-count"
+                          id="teacherRequestsCount">0 Requests</span>
+                </div>
+
+                <div class="requests-filter">
+                    <label for="teacherRequestFilter">Filter Requests</label>
+                    <select id="teacherRequestFilter">
+                        <option value="all">All Requests</option>
+                        <option value="pending">Pending</option>
+                        <option value="accepted">Accepted</option>
+                        <option value="rejected">Rejected</option>
+                        <option value="completed">Completed</option>
+                    </select>
+                </div>
+
+                <div class="teacher-requests-list"
+                     id="teacherRequestsList"></div>
+
+                <div class="empty-requests"
+                     id="teacherRequestsEmpty">
+                    <div class="empty-icon">
+                        <i class="fa-solid fa-inbox"></i>
+                    </div>
+                    <h3>No Requests Yet</h3>
+                    <p>You haven't received any lesson requests yet. Keep your profile updated to attract students.</p>
+                </div>
+            </section>
+
+        </main>
+
+        <script src="../js/auth-guard.js"></script>
+        <script src="../js/notifications-badge.js"></script>
+        <script src="../js/config.js"></script>
+        <script src="../js/pages/teacher-dashboard.js"></script>
+
+    </body>
+
+</html>

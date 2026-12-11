@@ -1,0 +1,68 @@
+.cta-section {
+    padding: 70px 0;
+    background-color: var(--white);
+}
+
+.cta-container {
+    background: linear-gradient(135deg, var(--primary-blue), var(--primary-navy));
+    border-radius: var(--radius-xl);
+    padding: 60px 40px;
+    text-align: center;
+    color: var(--white);
+}
+
+.cta-container h2 {
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.cta-container > p {
+    font-size: 17px;
+    color: rgba(255, 255, 255, 0.8);
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.cta-student-btn {
+    background-color: var(--white);
+    color: var(--primary-blue);
+    padding: 14px 28px;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    transition: var(--transition);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cta-student-btn:hover {
+    background-color: var(--bg-color);
+    color: var(--primary-navy);
+    transform: translateY(-3px);
+}
+
+.cta-teacher-btn {
+    background-color: var(--accent-orange);
+    color: var(--white);
+    padding: 14px 28px;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    transition: var(--transition);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cta-teacher-btn:hover {
+    background-color: var(--orange-hover);
+    color: var(--white);
+    transform: translateY(-3px);
+}

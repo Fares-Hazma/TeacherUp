@@ -1,0 +1,31 @@
+
+:root {
+    --primary-navy: #142D4E;
+    --primary-blue: #246BFD;
+    --accent-orange: #FF8A33;
+    --orange-hover: #E87520;
+    --accent-teal: #14B8A6;
+
+    --bg-color: #F4F7FB;
+    --white: #FFFFFF;
+    --text-primary: #263449;
+    --text-secondary: #64748B;
+    --border-color: #E2E8F0;
+
+    --font-en: 'Inter', sans-serif;
+    --font-ar: 'Cairo', sans-serif;
+
+    --container-width: 1200px;
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --radius-xl: 28px;
+    --radius-pill: 50px;
+
+    --shadow-sm: 0 2px 8px rgba(20, 45, 78, 0.06);
+    --shadow-md: 0 8px 24px rgba(20, 45, 78, 0.10);
+    --shadow-lg: 0 15px 40px rgba(20, 45, 78, 0.12);
+
+    --transition: all 0.25s ease;
+}

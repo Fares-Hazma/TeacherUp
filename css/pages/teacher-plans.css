@@ -1,0 +1,348 @@
+
+.plans-page {
+    min-height: 100vh;
+    padding: 65px 0 90px;
+    background: var(--bg-color);
+}
+
+.plans-container {
+    width: 1200px;
+    max-width: calc(100% - 40px);
+    margin: auto;
+}
+
+.plans-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.plans-label {
+    color: var(--primary-blue);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.plans-header h1 {
+    color: var(--primary-navy);
+    font-size: 38px;
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.plans-header p {
+    color: var(--text-secondary);
+    font-size: 16px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.current-plan-box {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: var(--white);
+    padding: 22px 28px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 40px;
+}
+
+.current-plan-icon {
+    width: 55px;
+    height: 55px;
+    background: rgba(255, 138, 51, 0.12);
+    color: var(--accent-orange);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+.current-plan-box div:nth-child(2) {
+    flex: 1;
+}
+
+.current-plan-box span {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.current-plan-box h3 {
+    color: var(--primary-navy);
+    font-size: 20px;
+    font-weight: 800;
+    margin: 3px 0 0;
+}
+
+.current-plan-status {
+    background: rgba(20, 184, 166, 0.12);
+    color: var(--teal);
+    padding: 7px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+.plan-card {
+    position: relative;
+    background: var(--white);
+    padding: 32px 25px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition);
+}
+
+.plan-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow-md);
+}
+
+.plan-card.active-plan {
+    border: 2px solid var(--primary-blue);
+}
+
+.premium-card {
+    border: 2px solid var(--accent-orange);
+}
+
+.plan-card-header {
+    text-align: center;
+}
+
+.plan-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    margin: 0 auto 18px;
+}
+
+.free-icon {
+    background: rgba(20, 184, 166, 0.12);
+    color: var(--teal);
+}
+
+.pro-icon {
+    background: rgba(36, 107, 253, 0.12);
+    color: var(--primary-blue);
+}
+
+.premium-icon {
+    background: rgba(255, 138, 51, 0.12);
+    color: var(--accent-orange);
+}
+
+.plan-card-header h2 {
+    color: var(--primary-navy);
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.plan-card-header p {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.plan-price {
+    text-align: center;
+    padding: 25px 0;
+    margin: 15px 0;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.plan-price h3 {
+    color: var(--primary-navy);
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.plan-price h3 span {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.plan-price p {
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin: 0;
+}
+
+.plan-features {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    margin: 10px 0 30px;
+    padding: 0;
+    flex: 1;
+}
+
+.plan-features li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--text-primary);
+    font-size: 14px;
+}
+
+.plan-features li i {
+    color: var(--teal);
+    margin-top: 4px;
+}
+
+.plan-features .disabled-feature {
+    color: var(--text-secondary);
+    opacity: 0.55;
+}
+
+.plan-features .disabled-feature i {
+    color: #DC3545;
+}
+
+.plan-btn {
+    width: 100%;
+    padding: 13px;
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.free-btn {
+    background: var(--bg-color);
+    color: var(--primary-navy);
+}
+
+.free-btn:hover {
+    background: var(--primary-navy);
+    color: var(--white);
+}
+
+.pro-btn {
+    background: var(--primary-blue);
+    color: var(--white);
+}
+
+.pro-btn:hover {
+    background: var(--primary-navy);
+}
+
+.premium-btn {
+    background: var(--accent-orange);
+    color: var(--white);
+}
+
+.premium-btn:hover {
+    background: var(--orange-hover);
+}
+
+.plan-btn:disabled {
+    background: var(--bg-color);
+    color: var(--text-secondary);
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+.popular-label {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--accent-orange);
+    color: var(--white);
+    padding: 6px 18px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.plans-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 35px;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.plans-note i {
+    color: var(--primary-blue);
+}
+
+.plans-note p {
+    margin: 0;
+}
+
+body[dir="rtl"] .plans-header {
+    direction: rtl;
+}
+
+body[dir="rtl"] .plan-features {
+    direction: rtl;
+    text-align: right;
+}
+
+@media (max-width: 992px) {
+    .plans-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .premium-card {
+        grid-column: 1 / -1;
+        width: calc(50% - 13px);
+        justify-self: center;
+    }
+}
+
+@media (max-width: 650px) {
+    .plans-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .premium-card {
+        grid-column: auto;
+        width: 100%;
+    }
+
+    .plans-header h1 {
+        font-size: 29px;
+    }
+
+    .current-plan-box {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .current-plan-status {
+        padding: 6px 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    .current-plan-box {
+        flex-wrap: wrap;
+    }
+
+    .current-plan-status {
+        margin-left: auto;
+    }
+}
